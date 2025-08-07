@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Sumbersuko Explorer</title>
+    <meta name="description" content="Explore beautiful natural locations and sustainable destinations with our interactive map and stunning photography">
+    <meta name="keywords" content="nature, sustainability, eco-tourism, green travel, environmental, outdoor">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Explore the Tranquil Charm of Sumbersuko">
+    <meta property="og:description" content="Explore beautiful natural locations and sustainable destinations with our interactive map and stunning photography">
+    
+    <!-- Twitter -->
+    <meta name="twitter:title" content="Explore the Tranquil Charm of Sumbersuko">
+    <meta name="twitter:description" content="Explore beautiful natural locations and sustainable destinations with our interactive map and stunning photography">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-green: #10b981;
+            --secondary-green: #065f46;
+            --light-green: #d1fae5;
+            --accent-green: #34d399;
+            --dark-green: #064e3b;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        h1, h2, h3 {
+            color: var(--secondary-green);
+        }
+    }
+
+    @layer components {
+        .btn-green {
+            @apply bg-[var(--primary-green)] text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-[var(--secondary-green)] hover:shadow-lg;
+        }
+        
+        .card-green {
+            @apply bg-white rounded-xl shadow-lg border border-[var(--light-green)] overflow-hidden transition-all duration-300 hover:shadow-xl hover:scale-105;
+        }
+        
+        .gradient-green {
+            background: linear-gradient(135deg, var(--primary-green), var(--accent-green));
+        }
+    }
+
+    @layer utilities {
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    }
+    </style>
+
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/VillageProfile.js"></script>
+    <script type="text/babel" src="components/ImageGallery.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
